@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.png">
-    <img src="./assets/profile-light.png" width="100%" alt="Hello, I’m Yuyang Zhang. Machine Learning · Distributed Systems">
+    <img src="./assets/profile-light.png" width="100%" alt="Hello, I’m Yuyang Zhang.">
   </picture>
 </p>
 
