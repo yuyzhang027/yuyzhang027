@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125 36" width="125" height="36">
+  <rect x=".5" y=".5" width="124" height="35" rx="9" fill="#faf8f2" stroke="#d9c7b4"/>
+  <g fill="none" stroke="#69371f" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4">
+    <path d="M21 13Q17 10 13 12v12q4-2 8 1 4-3 8-1V12q-4-2-8 1v12m76-7h12m-5-5 5 5-5 5"/>
+  </g>
+  <text x="43" y="23" font-family="Arial, sans-serif" font-size="14" fill="#4e3123" font-weight="bold">Notes</text>
+</svg>

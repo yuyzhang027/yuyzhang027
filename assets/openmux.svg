@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="68" viewBox="0 0 240 68">
+  <style>
+    @media (prefers-color-scheme:dark) {
+      rect { fill:#292722;stroke:#544739 } text { fill:#fff1db } path { stroke:#f09366 }
+    }
+    @media (min-width:155px) {
+      rect { x:5px;y:6px;width:230px;height:56px;stroke-width:1.2px }
+      text { font-size:22px;transform:translateY(-2px) }
+      path { transform:translate(59px,34px) scale(.65) }
+    }
+    @media (max-width:85px) {
+      path { display:none }
+      text { font-size:33px;transform:translate(-14px,2px) }
+    }
+  </style>
+  <rect x="1" y="1" width="238" height="66" rx="12" fill="#faf8f2" stroke="#e3d7c9" stroke-width="2"/>
+  <path transform="translate(39 34) scale(.86)" d="M-15-12H-10C-1-12-2 12 9 12H16M9 5 16 12 9 19M-15 12H-10Q-5 12-3 6M3-6Q6-12 10-12H16M9-19 16-12 9-5" fill="none" stroke="#bc542b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="134" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#302720" letter-spacing="-.7">OpenMux</text>
+</svg>

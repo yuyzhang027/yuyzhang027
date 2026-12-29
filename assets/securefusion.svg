@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="68" viewBox="0 0 240 68">
+  <style>
+    @media (prefers-color-scheme:dark) {
+      rect { fill:#292722;stroke:#544739 } text { fill:#fff1db } path { stroke:#f09366 }
+    }
+    @media (min-width:155px) {
+      rect { x:5px;y:6px;width:230px;height:56px;stroke-width:1.2px }
+      text { font-size:22px;transform:translateY(-2px) }
+      path { transform:translate(47px,34px) scale(.65) }
+    }
+    @media (max-width:85px) {
+      path { display:none }
+      text { font-size:33px;transform:translate(-14px,2px) }
+    }
+  </style>
+  <rect x="1" y="1" width="238" height="66" rx="12" fill="#faf8f2" stroke="#e3d7c9" stroke-width="2"/>
+  <path transform="translate(30 34) scale(.86)" d="M0-17 15-11V0Q14 11 0 18Q-14 11-15 0V-11Z M-7 0-2 5 8-6" fill="none" stroke="#bc542b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="134" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#302720" letter-spacing="-.7">SecureFusion</text>
+</svg>
