@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="68" viewBox="0 0 240 68">
+  <style>
+    @media (prefers-color-scheme:dark) {
+      rect { fill:#292722;stroke:#544739 } text { fill:#fff1db } path { stroke:#f09366 }
+    }
+    @media (min-width:155px) {
+      rect { x:5px;y:6px;width:230px;height:56px;stroke-width:1.2px }
+      text { font-size:22px;transform:translateY(-2px) }
+      path { transform:translate(76px,34px) scale(.65) }
+    }
+    @media (max-width:85px) {
+      path { display:none }
+      text { font-size:33px;transform:translate(-18px,2px) }
+    }
+  </style>
+  <rect x="1" y="1" width="238" height="66" rx="12" fill="#faf8f2" stroke="#e3d7c9" stroke-width="2"/>
+  <path transform="translate(64 34) scale(.86)" d="M-6-16H6M-4-16V-6L-14 12Q-15 15-12 15H12Q15 15 14 12L4-6V-16M-9 5H9" fill="none" stroke="#bc542b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#302720" letter-spacing="-.7">DWE</text>
+</svg>

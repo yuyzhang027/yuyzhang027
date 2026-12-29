@@ -11,6 +11,16 @@
 </p>
 
 <p align="center">
+  <img src="./assets/tag-distillation.svg" alt="Knowledge Distillation" height="26">
+  &nbsp;
+  <img src="./assets/tag-llm.svg" alt="LLM Training" height="26">
+  &nbsp;
+  <img src="./assets/tag-systems.svg" alt="AI Systems" height="26">
+  &nbsp;
+  <img src="./assets/tag-security.svg" alt="Code Security" height="26">
+</p>
+
+<p align="center">
   <a href="https://yuyzhang027.github.io/"><img src="./assets/website.svg" alt="Personal website" width="112"></a>
   &nbsp;
   <a href="https://yuyzhang027.github.io/notes/"><img src="./assets/notes.svg" alt="Algorithm notes" width="112"></a>
@@ -19,9 +29,9 @@
 <h3 align="center">Selected projects</h3>
 
 <p align="center">
+  <a href="https://github.com/dwe-lab/DWE"><img src="./assets/dwe.svg" alt="DWE" width="31%"></a>
   <a href="https://github.com/yuyzhang027/SecureFusion"><img src="./assets/securefusion.svg" alt="SecureFusion" width="31%"></a>
   <a href="https://github.com/yuyzhang027/OpenMux"><img src="./assets/openmux.svg" alt="OpenMux" width="31%"></a>
-  <a href="https://github.com/yuyzhang027/resume-skill"><img src="./assets/resume.svg" alt="Resume Skill" width="31%"></a>
 </p>
 
 <p align="center">
