@@ -14,6 +14,8 @@
   <img src="./assets/tag-post-training.svg" alt="Post-Training" height="26">
   &nbsp;
   <img src="./assets/tag-agent-systems.svg" alt="Agent Systems" height="26">
+  &nbsp;
+  <img src="./assets/tag-bitcoin.svg" alt="Bitcoin" height="26">
 </p>
 
 <p align="center">
