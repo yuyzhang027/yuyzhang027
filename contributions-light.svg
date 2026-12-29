@@ -1,0 +1,451 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img">
+<title>Daily contributions · 279 active days</title>
+<desc>A cat chases a ball of yarn above the public GitHub calendar. Darker orange in light mode and brighter orange in dark mode indicate more contributions.</desc>
+<style>
+.l0{--tile:#ebe6db;fill:var(--tile)}.l1{--tile:#f2cda9;fill:var(--tile)}.l2{--tile:#e9a06f;fill:var(--tile)}.l3{--tile:#ce683d;fill:var(--tile)}.l4{--tile:#9d4126;fill:var(--tile)}
+@keyframes chase {from{transform:translateX(-12px)}to{transform:translateX(1188px)}}
+@keyframes step {0%,100%{transform:rotate(-36deg)}50%{transform:rotate(36deg)}}
+@keyframes run {0%,100%{transform:translateY(-3px)}50%{transform:translateY(0)}}
+@keyframes swish {0%,100%{transform:rotate(-12deg)}50%{transform:rotate(9deg)}}
+@keyframes bounce {
+  0%,100%{transform:translateY(0);animation-timing-function:cubic-bezier(.33,.67,.67,1)}
+  50%{transform:translateY(-24px);animation-timing-function:cubic-bezier(.33,0,.67,.33)}
+}
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes glint {0%,7%,100%{fill:var(--tile)}2%{fill:#ffb138}}
+.race{transform:translateX(630px)}
+@media (prefers-reduced-motion:no-preference) {
+  .race{animation:chase 12s linear -2s infinite}
+  .cat{animation:run .44s ease-in-out infinite}
+  .tail{animation:swish .88s ease-in-out infinite}
+  .near,.far{animation:step .88s ease-in-out infinite}
+  .far{animation-delay:-.44s}
+  .ball{animation:bounce 1.2s linear infinite}
+  .roll{animation:spin .8s linear infinite}
+  rect[style]{animation:glint 12s ease-out infinite}
+}
+</style>
+<rect width="1000" height="280" rx="16" fill="#faf8f2"/>
+<g fill="#302720" font-family="Georgia, 'Times New Roman', serif">
+  <text x="24" y="40" font-size="29" letter-spacing="-.6">Daily contributions</text>
+  <text x="973" y="38" text-anchor="end" font-size="21" font-style="italic" fill="#756658">279 active days</text>
+</g>
+<g fill="#756658" font-family="Arial, sans-serif" font-size="16">
+<text x="24.0" y="258">Jan</text>
+<text x="114.0" y="258">Feb</text>
+<text x="186.0" y="258">Mar</text>
+<text x="258.0" y="258">Apr</text>
+<text x="330.0" y="258">May</text>
+<text x="420.0" y="258">Jun</text>
+<text x="492.0" y="258">Jul</text>
+<text x="564.0" y="258">Aug</text>
+<text x="654.0" y="258">Sep</text>
+<text x="726.0" y="258">Oct</text>
+<text x="816.0" y="258">Nov</text>
+<text x="888.0" y="258">Dec</text>
+</g>
+<rect data-day="2025-12-28" class="l2" x="24.0" y="112" width="14" height="14" rx="3" style="animation-delay:-1.570s"/>
+<rect data-day="2025-12-29" class="l1" x="24.0" y="130" width="14" height="14" rx="3" style="animation-delay:-1.525s"/>
+<rect data-day="2025-12-30" class="l3" x="24.0" y="148" width="14" height="14" rx="3" style="animation-delay:-1.480s"/>
+<rect data-day="2025-12-31" class="l1" x="24.0" y="166" width="14" height="14" rx="3" style="animation-delay:-1.435s"/>
+<rect data-day="2026-01-01" class="l1" x="24.0" y="184" width="14" height="14" rx="3" style="animation-delay:-1.390s"/>
+<rect data-day="2026-01-02" class="l1" x="24.0" y="202" width="14" height="14" rx="3" style="animation-delay:-1.345s"/>
+<rect data-day="2026-01-03" class="l0" x="24.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-01-04" class="l0" x="42.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-01-05" class="l0" x="42.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-01-06" class="l2" x="42.0" y="148" width="14" height="14" rx="3" style="animation-delay:-1.300s"/>
+<rect data-day="2026-01-07" class="l0" x="42.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-01-08" class="l0" x="42.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-01-09" class="l1" x="42.0" y="202" width="14" height="14" rx="3" style="animation-delay:-1.165s"/>
+<rect data-day="2026-01-10" class="l1" x="42.0" y="220" width="14" height="14" rx="3" style="animation-delay:-1.120s"/>
+<rect data-day="2026-01-11" class="l1" x="60.0" y="112" width="14" height="14" rx="3" style="animation-delay:-1.210s"/>
+<rect data-day="2026-01-12" class="l1" x="60.0" y="130" width="14" height="14" rx="3" style="animation-delay:-1.165s"/>
+<rect data-day="2026-01-13" class="l1" x="60.0" y="148" width="14" height="14" rx="3" style="animation-delay:-1.120s"/>
+<rect data-day="2026-01-14" class="l1" x="60.0" y="166" width="14" height="14" rx="3" style="animation-delay:-1.075s"/>
+<rect data-day="2026-01-15" class="l2" x="60.0" y="184" width="14" height="14" rx="3" style="animation-delay:-1.030s"/>
+<rect data-day="2026-01-16" class="l1" x="60.0" y="202" width="14" height="14" rx="3" style="animation-delay:-0.985s"/>
+<rect data-day="2026-01-17" class="l1" x="60.0" y="220" width="14" height="14" rx="3" style="animation-delay:-0.940s"/>
+<rect data-day="2026-01-18" class="l1" x="78.0" y="112" width="14" height="14" rx="3" style="animation-delay:-1.030s"/>
+<rect data-day="2026-01-19" class="l1" x="78.0" y="130" width="14" height="14" rx="3" style="animation-delay:-0.985s"/>
+<rect data-day="2026-01-20" class="l1" x="78.0" y="148" width="14" height="14" rx="3" style="animation-delay:-0.940s"/>
+<rect data-day="2026-01-21" class="l1" x="78.0" y="166" width="14" height="14" rx="3" style="animation-delay:-0.895s"/>
+<rect data-day="2026-01-22" class="l1" x="78.0" y="184" width="14" height="14" rx="3" style="animation-delay:-0.850s"/>
+<rect data-day="2026-01-23" class="l1" x="78.0" y="202" width="14" height="14" rx="3" style="animation-delay:-0.805s"/>
+<rect data-day="2026-01-24" class="l1" x="78.0" y="220" width="14" height="14" rx="3" style="animation-delay:-0.760s"/>
+<rect data-day="2026-01-25" class="l1" x="96.0" y="112" width="14" height="14" rx="3" style="animation-delay:-0.850s"/>
+<rect data-day="2026-01-26" class="l0" x="96.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-01-27" class="l1" x="96.0" y="148" width="14" height="14" rx="3" style="animation-delay:-0.760s"/>
+<rect data-day="2026-01-28" class="l1" x="96.0" y="166" width="14" height="14" rx="3" style="animation-delay:-0.715s"/>
+<rect data-day="2026-01-29" class="l0" x="96.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-01-30" class="l2" x="96.0" y="202" width="14" height="14" rx="3" style="animation-delay:-0.625s"/>
+<rect data-day="2026-01-31" class="l1" x="96.0" y="220" width="14" height="14" rx="3" style="animation-delay:-0.580s"/>
+<rect data-day="2026-02-01" class="l2" x="114.0" y="112" width="14" height="14" rx="3" style="animation-delay:-0.670s"/>
+<rect data-day="2026-02-02" class="l1" x="114.0" y="130" width="14" height="14" rx="3" style="animation-delay:-0.625s"/>
+<rect data-day="2026-02-03" class="l1" x="114.0" y="148" width="14" height="14" rx="3" style="animation-delay:-0.580s"/>
+<rect data-day="2026-02-04" class="l2" x="114.0" y="166" width="14" height="14" rx="3" style="animation-delay:-0.535s"/>
+<rect data-day="2026-02-05" class="l1" x="114.0" y="184" width="14" height="14" rx="3" style="animation-delay:-0.490s"/>
+<rect data-day="2026-02-06" class="l2" x="114.0" y="202" width="14" height="14" rx="3" style="animation-delay:-0.445s"/>
+<rect data-day="2026-02-07" class="l1" x="114.0" y="220" width="14" height="14" rx="3" style="animation-delay:-0.400s"/>
+<rect data-day="2026-02-08" class="l1" x="132.0" y="112" width="14" height="14" rx="3" style="animation-delay:-0.490s"/>
+<rect data-day="2026-02-09" class="l1" x="132.0" y="130" width="14" height="14" rx="3" style="animation-delay:-0.445s"/>
+<rect data-day="2026-02-10" class="l2" x="132.0" y="148" width="14" height="14" rx="3" style="animation-delay:-0.400s"/>
+<rect data-day="2026-02-11" class="l1" x="132.0" y="166" width="14" height="14" rx="3" style="animation-delay:-0.355s"/>
+<rect data-day="2026-02-12" class="l2" x="132.0" y="184" width="14" height="14" rx="3" style="animation-delay:-0.310s"/>
+<rect data-day="2026-02-13" class="l2" x="132.0" y="202" width="14" height="14" rx="3" style="animation-delay:-0.265s"/>
+<rect data-day="2026-02-14" class="l2" x="132.0" y="220" width="14" height="14" rx="3" style="animation-delay:-0.220s"/>
+<rect data-day="2026-02-15" class="l2" x="150.0" y="112" width="14" height="14" rx="3" style="animation-delay:-0.310s"/>
+<rect data-day="2026-02-16" class="l2" x="150.0" y="130" width="14" height="14" rx="3" style="animation-delay:-0.265s"/>
+<rect data-day="2026-02-17" class="l2" x="150.0" y="148" width="14" height="14" rx="3" style="animation-delay:-0.220s"/>
+<rect data-day="2026-02-18" class="l2" x="150.0" y="166" width="14" height="14" rx="3" style="animation-delay:-0.175s"/>
+<rect data-day="2026-02-19" class="l1" x="150.0" y="184" width="14" height="14" rx="3" style="animation-delay:-0.130s"/>
+<rect data-day="2026-02-20" class="l2" x="150.0" y="202" width="14" height="14" rx="3" style="animation-delay:-0.085s"/>
+<rect data-day="2026-02-21" class="l2" x="150.0" y="220" width="14" height="14" rx="3" style="animation-delay:-0.040s"/>
+<rect data-day="2026-02-22" class="l2" x="168.0" y="112" width="14" height="14" rx="3" style="animation-delay:-0.130s"/>
+<rect data-day="2026-02-23" class="l2" x="168.0" y="130" width="14" height="14" rx="3" style="animation-delay:-0.085s"/>
+<rect data-day="2026-02-24" class="l1" x="168.0" y="148" width="14" height="14" rx="3" style="animation-delay:-0.040s"/>
+<rect data-day="2026-02-25" class="l1" x="168.0" y="166" width="14" height="14" rx="3" style="animation-delay:0.005s"/>
+<rect data-day="2026-02-26" class="l1" x="168.0" y="184" width="14" height="14" rx="3" style="animation-delay:0.050s"/>
+<rect data-day="2026-02-27" class="l1" x="168.0" y="202" width="14" height="14" rx="3" style="animation-delay:0.095s"/>
+<rect data-day="2026-02-28" class="l1" x="168.0" y="220" width="14" height="14" rx="3" style="animation-delay:0.140s"/>
+<rect data-day="2026-03-01" class="l1" x="186.0" y="112" width="14" height="14" rx="3" style="animation-delay:0.050s"/>
+<rect data-day="2026-03-02" class="l1" x="186.0" y="130" width="14" height="14" rx="3" style="animation-delay:0.095s"/>
+<rect data-day="2026-03-03" class="l2" x="186.0" y="148" width="14" height="14" rx="3" style="animation-delay:0.140s"/>
+<rect data-day="2026-03-04" class="l1" x="186.0" y="166" width="14" height="14" rx="3" style="animation-delay:0.185s"/>
+<rect data-day="2026-03-05" class="l2" x="186.0" y="184" width="14" height="14" rx="3" style="animation-delay:0.230s"/>
+<rect data-day="2026-03-06" class="l1" x="186.0" y="202" width="14" height="14" rx="3" style="animation-delay:0.275s"/>
+<rect data-day="2026-03-07" class="l2" x="186.0" y="220" width="14" height="14" rx="3" style="animation-delay:0.320s"/>
+<rect data-day="2026-03-08" class="l1" x="204.0" y="112" width="14" height="14" rx="3" style="animation-delay:0.230s"/>
+<rect data-day="2026-03-09" class="l1" x="204.0" y="130" width="14" height="14" rx="3" style="animation-delay:0.275s"/>
+<rect data-day="2026-03-10" class="l1" x="204.0" y="148" width="14" height="14" rx="3" style="animation-delay:0.320s"/>
+<rect data-day="2026-03-11" class="l1" x="204.0" y="166" width="14" height="14" rx="3" style="animation-delay:0.365s"/>
+<rect data-day="2026-03-12" class="l1" x="204.0" y="184" width="14" height="14" rx="3" style="animation-delay:0.410s"/>
+<rect data-day="2026-03-13" class="l1" x="204.0" y="202" width="14" height="14" rx="3" style="animation-delay:0.455s"/>
+<rect data-day="2026-03-14" class="l1" x="204.0" y="220" width="14" height="14" rx="3" style="animation-delay:0.500s"/>
+<rect data-day="2026-03-15" class="l3" x="222.0" y="112" width="14" height="14" rx="3" style="animation-delay:0.410s"/>
+<rect data-day="2026-03-16" class="l1" x="222.0" y="130" width="14" height="14" rx="3" style="animation-delay:0.455s"/>
+<rect data-day="2026-03-17" class="l2" x="222.0" y="148" width="14" height="14" rx="3" style="animation-delay:0.500s"/>
+<rect data-day="2026-03-18" class="l1" x="222.0" y="166" width="14" height="14" rx="3" style="animation-delay:0.545s"/>
+<rect data-day="2026-03-19" class="l1" x="222.0" y="184" width="14" height="14" rx="3" style="animation-delay:0.590s"/>
+<rect data-day="2026-03-20" class="l3" x="222.0" y="202" width="14" height="14" rx="3" style="animation-delay:0.635s"/>
+<rect data-day="2026-03-21" class="l1" x="222.0" y="220" width="14" height="14" rx="3" style="animation-delay:0.680s"/>
+<rect data-day="2026-03-22" class="l1" x="240.0" y="112" width="14" height="14" rx="3" style="animation-delay:0.590s"/>
+<rect data-day="2026-03-23" class="l1" x="240.0" y="130" width="14" height="14" rx="3" style="animation-delay:0.635s"/>
+<rect data-day="2026-03-24" class="l1" x="240.0" y="148" width="14" height="14" rx="3" style="animation-delay:0.680s"/>
+<rect data-day="2026-03-25" class="l1" x="240.0" y="166" width="14" height="14" rx="3" style="animation-delay:0.725s"/>
+<rect data-day="2026-03-26" class="l1" x="240.0" y="184" width="14" height="14" rx="3" style="animation-delay:0.770s"/>
+<rect data-day="2026-03-27" class="l1" x="240.0" y="202" width="14" height="14" rx="3" style="animation-delay:0.815s"/>
+<rect data-day="2026-03-28" class="l1" x="240.0" y="220" width="14" height="14" rx="3" style="animation-delay:0.860s"/>
+<rect data-day="2026-03-29" class="l1" x="258.0" y="112" width="14" height="14" rx="3" style="animation-delay:0.770s"/>
+<rect data-day="2026-03-30" class="l1" x="258.0" y="130" width="14" height="14" rx="3" style="animation-delay:0.815s"/>
+<rect data-day="2026-03-31" class="l1" x="258.0" y="148" width="14" height="14" rx="3" style="animation-delay:0.860s"/>
+<rect data-day="2026-04-01" class="l1" x="258.0" y="166" width="14" height="14" rx="3" style="animation-delay:0.905s"/>
+<rect data-day="2026-04-02" class="l1" x="258.0" y="184" width="14" height="14" rx="3" style="animation-delay:0.950s"/>
+<rect data-day="2026-04-03" class="l1" x="258.0" y="202" width="14" height="14" rx="3" style="animation-delay:0.995s"/>
+<rect data-day="2026-04-04" class="l1" x="258.0" y="220" width="14" height="14" rx="3" style="animation-delay:1.040s"/>
+<rect data-day="2026-04-05" class="l0" x="276.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-04-06" class="l0" x="276.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-04-07" class="l1" x="276.0" y="148" width="14" height="14" rx="3" style="animation-delay:1.040s"/>
+<rect data-day="2026-04-08" class="l0" x="276.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-04-09" class="l0" x="276.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-04-10" class="l1" x="276.0" y="202" width="14" height="14" rx="3" style="animation-delay:1.175s"/>
+<rect data-day="2026-04-11" class="l1" x="276.0" y="220" width="14" height="14" rx="3" style="animation-delay:1.220s"/>
+<rect data-day="2026-04-12" class="l1" x="294.0" y="112" width="14" height="14" rx="3" style="animation-delay:1.130s"/>
+<rect data-day="2026-04-13" class="l1" x="294.0" y="130" width="14" height="14" rx="3" style="animation-delay:1.175s"/>
+<rect data-day="2026-04-14" class="l1" x="294.0" y="148" width="14" height="14" rx="3" style="animation-delay:1.220s"/>
+<rect data-day="2026-04-15" class="l1" x="294.0" y="166" width="14" height="14" rx="3" style="animation-delay:1.265s"/>
+<rect data-day="2026-04-16" class="l1" x="294.0" y="184" width="14" height="14" rx="3" style="animation-delay:1.310s"/>
+<rect data-day="2026-04-17" class="l1" x="294.0" y="202" width="14" height="14" rx="3" style="animation-delay:1.355s"/>
+<rect data-day="2026-04-18" class="l0" x="294.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-04-19" class="l1" x="312.0" y="112" width="14" height="14" rx="3" style="animation-delay:1.310s"/>
+<rect data-day="2026-04-20" class="l1" x="312.0" y="130" width="14" height="14" rx="3" style="animation-delay:1.355s"/>
+<rect data-day="2026-04-21" class="l1" x="312.0" y="148" width="14" height="14" rx="3" style="animation-delay:1.400s"/>
+<rect data-day="2026-04-22" class="l1" x="312.0" y="166" width="14" height="14" rx="3" style="animation-delay:1.445s"/>
+<rect data-day="2026-04-23" class="l1" x="312.0" y="184" width="14" height="14" rx="3" style="animation-delay:1.490s"/>
+<rect data-day="2026-04-24" class="l1" x="312.0" y="202" width="14" height="14" rx="3" style="animation-delay:1.535s"/>
+<rect data-day="2026-04-25" class="l0" x="312.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-04-26" class="l0" x="330.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-04-27" class="l1" x="330.0" y="130" width="14" height="14" rx="3" style="animation-delay:1.535s"/>
+<rect data-day="2026-04-28" class="l1" x="330.0" y="148" width="14" height="14" rx="3" style="animation-delay:1.580s"/>
+<rect data-day="2026-04-29" class="l1" x="330.0" y="166" width="14" height="14" rx="3" style="animation-delay:1.625s"/>
+<rect data-day="2026-04-30" class="l1" x="330.0" y="184" width="14" height="14" rx="3" style="animation-delay:1.670s"/>
+<rect data-day="2026-05-01" class="l1" x="330.0" y="202" width="14" height="14" rx="3" style="animation-delay:1.715s"/>
+<rect data-day="2026-05-02" class="l1" x="330.0" y="220" width="14" height="14" rx="3" style="animation-delay:1.760s"/>
+<rect data-day="2026-05-03" class="l2" x="348.0" y="112" width="14" height="14" rx="3" style="animation-delay:1.670s"/>
+<rect data-day="2026-05-04" class="l1" x="348.0" y="130" width="14" height="14" rx="3" style="animation-delay:1.715s"/>
+<rect data-day="2026-05-05" class="l0" x="348.0" y="148" width="14" height="14" rx="3"/>
+<rect data-day="2026-05-06" class="l1" x="348.0" y="166" width="14" height="14" rx="3" style="animation-delay:1.805s"/>
+<rect data-day="2026-05-07" class="l1" x="348.0" y="184" width="14" height="14" rx="3" style="animation-delay:1.850s"/>
+<rect data-day="2026-05-08" class="l1" x="348.0" y="202" width="14" height="14" rx="3" style="animation-delay:1.895s"/>
+<rect data-day="2026-05-09" class="l1" x="348.0" y="220" width="14" height="14" rx="3" style="animation-delay:1.940s"/>
+<rect data-day="2026-05-10" class="l1" x="366.0" y="112" width="14" height="14" rx="3" style="animation-delay:1.850s"/>
+<rect data-day="2026-05-11" class="l2" x="366.0" y="130" width="14" height="14" rx="3" style="animation-delay:1.895s"/>
+<rect data-day="2026-05-12" class="l3" x="366.0" y="148" width="14" height="14" rx="3" style="animation-delay:1.940s"/>
+<rect data-day="2026-05-13" class="l2" x="366.0" y="166" width="14" height="14" rx="3" style="animation-delay:1.985s"/>
+<rect data-day="2026-05-14" class="l2" x="366.0" y="184" width="14" height="14" rx="3" style="animation-delay:2.030s"/>
+<rect data-day="2026-05-15" class="l1" x="366.0" y="202" width="14" height="14" rx="3" style="animation-delay:2.075s"/>
+<rect data-day="2026-05-16" class="l1" x="366.0" y="220" width="14" height="14" rx="3" style="animation-delay:2.120s"/>
+<rect data-day="2026-05-17" class="l1" x="384.0" y="112" width="14" height="14" rx="3" style="animation-delay:2.030s"/>
+<rect data-day="2026-05-18" class="l1" x="384.0" y="130" width="14" height="14" rx="3" style="animation-delay:2.075s"/>
+<rect data-day="2026-05-19" class="l1" x="384.0" y="148" width="14" height="14" rx="3" style="animation-delay:2.120s"/>
+<rect data-day="2026-05-20" class="l1" x="384.0" y="166" width="14" height="14" rx="3" style="animation-delay:2.165s"/>
+<rect data-day="2026-05-21" class="l2" x="384.0" y="184" width="14" height="14" rx="3" style="animation-delay:2.210s"/>
+<rect data-day="2026-05-22" class="l1" x="384.0" y="202" width="14" height="14" rx="3" style="animation-delay:2.255s"/>
+<rect data-day="2026-05-23" class="l1" x="384.0" y="220" width="14" height="14" rx="3" style="animation-delay:2.300s"/>
+<rect data-day="2026-05-24" class="l1" x="402.0" y="112" width="14" height="14" rx="3" style="animation-delay:2.210s"/>
+<rect data-day="2026-05-25" class="l1" x="402.0" y="130" width="14" height="14" rx="3" style="animation-delay:2.255s"/>
+<rect data-day="2026-05-26" class="l1" x="402.0" y="148" width="14" height="14" rx="3" style="animation-delay:2.300s"/>
+<rect data-day="2026-05-27" class="l2" x="402.0" y="166" width="14" height="14" rx="3" style="animation-delay:2.345s"/>
+<rect data-day="2026-05-28" class="l1" x="402.0" y="184" width="14" height="14" rx="3" style="animation-delay:2.390s"/>
+<rect data-day="2026-05-29" class="l2" x="402.0" y="202" width="14" height="14" rx="3" style="animation-delay:2.435s"/>
+<rect data-day="2026-05-30" class="l1" x="402.0" y="220" width="14" height="14" rx="3" style="animation-delay:2.480s"/>
+<rect data-day="2026-05-31" class="l1" x="420.0" y="112" width="14" height="14" rx="3" style="animation-delay:2.390s"/>
+<rect data-day="2026-06-01" class="l1" x="420.0" y="130" width="14" height="14" rx="3" style="animation-delay:2.435s"/>
+<rect data-day="2026-06-02" class="l2" x="420.0" y="148" width="14" height="14" rx="3" style="animation-delay:2.480s"/>
+<rect data-day="2026-06-03" class="l1" x="420.0" y="166" width="14" height="14" rx="3" style="animation-delay:2.525s"/>
+<rect data-day="2026-06-04" class="l1" x="420.0" y="184" width="14" height="14" rx="3" style="animation-delay:2.570s"/>
+<rect data-day="2026-06-05" class="l1" x="420.0" y="202" width="14" height="14" rx="3" style="animation-delay:2.615s"/>
+<rect data-day="2026-06-06" class="l1" x="420.0" y="220" width="14" height="14" rx="3" style="animation-delay:2.660s"/>
+<rect data-day="2026-06-07" class="l1" x="438.0" y="112" width="14" height="14" rx="3" style="animation-delay:2.570s"/>
+<rect data-day="2026-06-08" class="l1" x="438.0" y="130" width="14" height="14" rx="3" style="animation-delay:2.615s"/>
+<rect data-day="2026-06-09" class="l1" x="438.0" y="148" width="14" height="14" rx="3" style="animation-delay:2.660s"/>
+<rect data-day="2026-06-10" class="l1" x="438.0" y="166" width="14" height="14" rx="3" style="animation-delay:2.705s"/>
+<rect data-day="2026-06-11" class="l1" x="438.0" y="184" width="14" height="14" rx="3" style="animation-delay:2.750s"/>
+<rect data-day="2026-06-12" class="l1" x="438.0" y="202" width="14" height="14" rx="3" style="animation-delay:2.795s"/>
+<rect data-day="2026-06-13" class="l0" x="438.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-06-14" class="l1" x="456.0" y="112" width="14" height="14" rx="3" style="animation-delay:2.750s"/>
+<rect data-day="2026-06-15" class="l1" x="456.0" y="130" width="14" height="14" rx="3" style="animation-delay:2.795s"/>
+<rect data-day="2026-06-16" class="l2" x="456.0" y="148" width="14" height="14" rx="3" style="animation-delay:2.840s"/>
+<rect data-day="2026-06-17" class="l1" x="456.0" y="166" width="14" height="14" rx="3" style="animation-delay:2.885s"/>
+<rect data-day="2026-06-18" class="l1" x="456.0" y="184" width="14" height="14" rx="3" style="animation-delay:2.930s"/>
+<rect data-day="2026-06-19" class="l0" x="456.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-06-20" class="l1" x="456.0" y="220" width="14" height="14" rx="3" style="animation-delay:3.020s"/>
+<rect data-day="2026-06-21" class="l1" x="474.0" y="112" width="14" height="14" rx="3" style="animation-delay:2.930s"/>
+<rect data-day="2026-06-22" class="l1" x="474.0" y="130" width="14" height="14" rx="3" style="animation-delay:2.975s"/>
+<rect data-day="2026-06-23" class="l0" x="474.0" y="148" width="14" height="14" rx="3"/>
+<rect data-day="2026-06-24" class="l1" x="474.0" y="166" width="14" height="14" rx="3" style="animation-delay:3.065s"/>
+<rect data-day="2026-06-25" class="l1" x="474.0" y="184" width="14" height="14" rx="3" style="animation-delay:3.110s"/>
+<rect data-day="2026-06-26" class="l0" x="474.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-06-27" class="l1" x="474.0" y="220" width="14" height="14" rx="3" style="animation-delay:3.200s"/>
+<rect data-day="2026-06-28" class="l1" x="492.0" y="112" width="14" height="14" rx="3" style="animation-delay:3.110s"/>
+<rect data-day="2026-06-29" class="l1" x="492.0" y="130" width="14" height="14" rx="3" style="animation-delay:3.155s"/>
+<rect data-day="2026-06-30" class="l1" x="492.0" y="148" width="14" height="14" rx="3" style="animation-delay:3.200s"/>
+<rect data-day="2026-07-01" class="l1" x="492.0" y="166" width="14" height="14" rx="3" style="animation-delay:3.245s"/>
+<rect data-day="2026-07-02" class="l0" x="492.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-03" class="l0" x="492.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-04" class="l0" x="492.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-05" class="l0" x="510.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-06" class="l0" x="510.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-07" class="l0" x="510.0" y="148" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-08" class="l0" x="510.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-09" class="l1" x="510.0" y="184" width="14" height="14" rx="3" style="animation-delay:3.470s"/>
+<rect data-day="2026-07-10" class="l0" x="510.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-11" class="l1" x="510.0" y="220" width="14" height="14" rx="3" style="animation-delay:3.560s"/>
+<rect data-day="2026-07-12" class="l0" x="528.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-13" class="l0" x="528.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-14" class="l0" x="528.0" y="148" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-15" class="l0" x="528.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-16" class="l0" x="528.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-17" class="l0" x="528.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-18" class="l0" x="528.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-19" class="l0" x="546.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-20" class="l0" x="546.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-21" class="l0" x="546.0" y="148" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-22" class="l3" x="546.0" y="166" width="14" height="14" rx="3" style="animation-delay:3.785s"/>
+<rect data-day="2026-07-23" class="l1" x="546.0" y="184" width="14" height="14" rx="3" style="animation-delay:3.830s"/>
+<rect data-day="2026-07-24" class="l2" x="546.0" y="202" width="14" height="14" rx="3" style="animation-delay:3.875s"/>
+<rect data-day="2026-07-25" class="l1" x="546.0" y="220" width="14" height="14" rx="3" style="animation-delay:3.920s"/>
+<rect data-day="2026-07-26" class="l1" x="564.0" y="112" width="14" height="14" rx="3" style="animation-delay:3.830s"/>
+<rect data-day="2026-07-27" class="l1" x="564.0" y="130" width="14" height="14" rx="3" style="animation-delay:3.875s"/>
+<rect data-day="2026-07-28" class="l2" x="564.0" y="148" width="14" height="14" rx="3" style="animation-delay:3.920s"/>
+<rect data-day="2026-07-29" class="l0" x="564.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-07-30" class="l4" x="564.0" y="184" width="14" height="14" rx="3" style="animation-delay:4.010s"/>
+<rect data-day="2026-07-31" class="l4" x="564.0" y="202" width="14" height="14" rx="3" style="animation-delay:4.055s"/>
+<rect data-day="2026-08-01" class="l4" x="564.0" y="220" width="14" height="14" rx="3" style="animation-delay:4.100s"/>
+<rect data-day="2026-08-02" class="l2" x="582.0" y="112" width="14" height="14" rx="3" style="animation-delay:4.010s"/>
+<rect data-day="2026-08-03" class="l2" x="582.0" y="130" width="14" height="14" rx="3" style="animation-delay:4.055s"/>
+<rect data-day="2026-08-04" class="l2" x="582.0" y="148" width="14" height="14" rx="3" style="animation-delay:4.100s"/>
+<rect data-day="2026-08-05" class="l1" x="582.0" y="166" width="14" height="14" rx="3" style="animation-delay:4.145s"/>
+<rect data-day="2026-08-06" class="l2" x="582.0" y="184" width="14" height="14" rx="3" style="animation-delay:4.190s"/>
+<rect data-day="2026-08-07" class="l2" x="582.0" y="202" width="14" height="14" rx="3" style="animation-delay:4.235s"/>
+<rect data-day="2026-08-08" class="l2" x="582.0" y="220" width="14" height="14" rx="3" style="animation-delay:4.280s"/>
+<rect data-day="2026-08-09" class="l1" x="600.0" y="112" width="14" height="14" rx="3" style="animation-delay:4.190s"/>
+<rect data-day="2026-08-10" class="l3" x="600.0" y="130" width="14" height="14" rx="3" style="animation-delay:4.235s"/>
+<rect data-day="2026-08-11" class="l1" x="600.0" y="148" width="14" height="14" rx="3" style="animation-delay:4.280s"/>
+<rect data-day="2026-08-12" class="l2" x="600.0" y="166" width="14" height="14" rx="3" style="animation-delay:4.325s"/>
+<rect data-day="2026-08-13" class="l1" x="600.0" y="184" width="14" height="14" rx="3" style="animation-delay:4.370s"/>
+<rect data-day="2026-08-14" class="l0" x="600.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-08-15" class="l0" x="600.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-08-16" class="l1" x="618.0" y="112" width="14" height="14" rx="3" style="animation-delay:4.370s"/>
+<rect data-day="2026-08-17" class="l1" x="618.0" y="130" width="14" height="14" rx="3" style="animation-delay:4.415s"/>
+<rect data-day="2026-08-18" class="l1" x="618.0" y="148" width="14" height="14" rx="3" style="animation-delay:4.460s"/>
+<rect data-day="2026-08-19" class="l1" x="618.0" y="166" width="14" height="14" rx="3" style="animation-delay:4.505s"/>
+<rect data-day="2026-08-20" class="l3" x="618.0" y="184" width="14" height="14" rx="3" style="animation-delay:4.550s"/>
+<rect data-day="2026-08-21" class="l1" x="618.0" y="202" width="14" height="14" rx="3" style="animation-delay:4.595s"/>
+<rect data-day="2026-08-22" class="l1" x="618.0" y="220" width="14" height="14" rx="3" style="animation-delay:4.640s"/>
+<rect data-day="2026-08-23" class="l0" x="636.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-08-24" class="l1" x="636.0" y="130" width="14" height="14" rx="3" style="animation-delay:4.595s"/>
+<rect data-day="2026-08-25" class="l1" x="636.0" y="148" width="14" height="14" rx="3" style="animation-delay:4.640s"/>
+<rect data-day="2026-08-26" class="l1" x="636.0" y="166" width="14" height="14" rx="3" style="animation-delay:4.685s"/>
+<rect data-day="2026-08-27" class="l1" x="636.0" y="184" width="14" height="14" rx="3" style="animation-delay:4.730s"/>
+<rect data-day="2026-08-28" class="l1" x="636.0" y="202" width="14" height="14" rx="3" style="animation-delay:4.775s"/>
+<rect data-day="2026-08-29" class="l3" x="636.0" y="220" width="14" height="14" rx="3" style="animation-delay:4.820s"/>
+<rect data-day="2026-08-30" class="l4" x="654.0" y="112" width="14" height="14" rx="3" style="animation-delay:4.730s"/>
+<rect data-day="2026-08-31" class="l1" x="654.0" y="130" width="14" height="14" rx="3" style="animation-delay:4.775s"/>
+<rect data-day="2026-09-01" class="l1" x="654.0" y="148" width="14" height="14" rx="3" style="animation-delay:4.820s"/>
+<rect data-day="2026-09-02" class="l0" x="654.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-03" class="l1" x="654.0" y="184" width="14" height="14" rx="3" style="animation-delay:4.910s"/>
+<rect data-day="2026-09-04" class="l1" x="654.0" y="202" width="14" height="14" rx="3" style="animation-delay:4.955s"/>
+<rect data-day="2026-09-05" class="l0" x="654.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-06" class="l1" x="672.0" y="112" width="14" height="14" rx="3" style="animation-delay:4.910s"/>
+<rect data-day="2026-09-07" class="l2" x="672.0" y="130" width="14" height="14" rx="3" style="animation-delay:4.955s"/>
+<rect data-day="2026-09-08" class="l3" x="672.0" y="148" width="14" height="14" rx="3" style="animation-delay:5.000s"/>
+<rect data-day="2026-09-09" class="l1" x="672.0" y="166" width="14" height="14" rx="3" style="animation-delay:5.045s"/>
+<rect data-day="2026-09-10" class="l0" x="672.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-11" class="l1" x="672.0" y="202" width="14" height="14" rx="3" style="animation-delay:5.135s"/>
+<rect data-day="2026-09-12" class="l0" x="672.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-13" class="l0" x="690.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-14" class="l0" x="690.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-15" class="l2" x="690.0" y="148" width="14" height="14" rx="3" style="animation-delay:5.180s"/>
+<rect data-day="2026-09-16" class="l3" x="690.0" y="166" width="14" height="14" rx="3" style="animation-delay:5.225s"/>
+<rect data-day="2026-09-17" class="l1" x="690.0" y="184" width="14" height="14" rx="3" style="animation-delay:5.270s"/>
+<rect data-day="2026-09-18" class="l1" x="690.0" y="202" width="14" height="14" rx="3" style="animation-delay:5.315s"/>
+<rect data-day="2026-09-19" class="l0" x="690.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-20" class="l0" x="708.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-21" class="l0" x="708.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-22" class="l2" x="708.0" y="148" width="14" height="14" rx="3" style="animation-delay:5.360s"/>
+<rect data-day="2026-09-23" class="l1" x="708.0" y="166" width="14" height="14" rx="3" style="animation-delay:5.405s"/>
+<rect data-day="2026-09-24" class="l1" x="708.0" y="184" width="14" height="14" rx="3" style="animation-delay:5.450s"/>
+<rect data-day="2026-09-25" class="l1" x="708.0" y="202" width="14" height="14" rx="3" style="animation-delay:5.495s"/>
+<rect data-day="2026-09-26" class="l0" x="708.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-27" class="l0" x="726.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-09-28" class="l1" x="726.0" y="130" width="14" height="14" rx="3" style="animation-delay:5.495s"/>
+<rect data-day="2026-09-29" class="l1" x="726.0" y="148" width="14" height="14" rx="3" style="animation-delay:5.540s"/>
+<rect data-day="2026-09-30" class="l0" x="726.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-01" class="l1" x="726.0" y="184" width="14" height="14" rx="3" style="animation-delay:5.630s"/>
+<rect data-day="2026-10-02" class="l0" x="726.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-03" class="l0" x="726.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-04" class="l1" x="744.0" y="112" width="14" height="14" rx="3" style="animation-delay:5.630s"/>
+<rect data-day="2026-10-05" class="l4" x="744.0" y="130" width="14" height="14" rx="3" style="animation-delay:5.675s"/>
+<rect data-day="2026-10-06" class="l0" x="744.0" y="148" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-07" class="l0" x="744.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-08" class="l0" x="744.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-09" class="l1" x="744.0" y="202" width="14" height="14" rx="3" style="animation-delay:5.855s"/>
+<rect data-day="2026-10-10" class="l3" x="744.0" y="220" width="14" height="14" rx="3" style="animation-delay:5.900s"/>
+<rect data-day="2026-10-11" class="l0" x="762.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-12" class="l1" x="762.0" y="130" width="14" height="14" rx="3" style="animation-delay:5.855s"/>
+<rect data-day="2026-10-13" class="l0" x="762.0" y="148" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-14" class="l1" x="762.0" y="166" width="14" height="14" rx="3" style="animation-delay:5.945s"/>
+<rect data-day="2026-10-15" class="l1" x="762.0" y="184" width="14" height="14" rx="3" style="animation-delay:5.990s"/>
+<rect data-day="2026-10-16" class="l0" x="762.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-17" class="l1" x="762.0" y="220" width="14" height="14" rx="3" style="animation-delay:6.080s"/>
+<rect data-day="2026-10-18" class="l0" x="780.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-19" class="l1" x="780.0" y="130" width="14" height="14" rx="3" style="animation-delay:6.035s"/>
+<rect data-day="2026-10-20" class="l1" x="780.0" y="148" width="14" height="14" rx="3" style="animation-delay:6.080s"/>
+<rect data-day="2026-10-21" class="l0" x="780.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-22" class="l1" x="780.0" y="184" width="14" height="14" rx="3" style="animation-delay:6.170s"/>
+<rect data-day="2026-10-23" class="l1" x="780.0" y="202" width="14" height="14" rx="3" style="animation-delay:6.215s"/>
+<rect data-day="2026-10-24" class="l1" x="780.0" y="220" width="14" height="14" rx="3" style="animation-delay:6.260s"/>
+<rect data-day="2026-10-25" class="l0" x="798.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-26" class="l1" x="798.0" y="130" width="14" height="14" rx="3" style="animation-delay:6.215s"/>
+<rect data-day="2026-10-27" class="l1" x="798.0" y="148" width="14" height="14" rx="3" style="animation-delay:6.260s"/>
+<rect data-day="2026-10-28" class="l0" x="798.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-29" class="l0" x="798.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-30" class="l0" x="798.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-10-31" class="l2" x="798.0" y="220" width="14" height="14" rx="3" style="animation-delay:6.440s"/>
+<rect data-day="2026-11-01" class="l0" x="816.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-02" class="l1" x="816.0" y="130" width="14" height="14" rx="3" style="animation-delay:6.395s"/>
+<rect data-day="2026-11-03" class="l3" x="816.0" y="148" width="14" height="14" rx="3" style="animation-delay:6.440s"/>
+<rect data-day="2026-11-04" class="l2" x="816.0" y="166" width="14" height="14" rx="3" style="animation-delay:6.485s"/>
+<rect data-day="2026-11-05" class="l1" x="816.0" y="184" width="14" height="14" rx="3" style="animation-delay:6.530s"/>
+<rect data-day="2026-11-06" class="l0" x="816.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-07" class="l0" x="816.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-08" class="l0" x="834.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-09" class="l0" x="834.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-10" class="l1" x="834.0" y="148" width="14" height="14" rx="3" style="animation-delay:6.620s"/>
+<rect data-day="2026-11-11" class="l0" x="834.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-12" class="l0" x="834.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-13" class="l0" x="834.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-14" class="l0" x="834.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-15" class="l1" x="852.0" y="112" width="14" height="14" rx="3" style="animation-delay:6.710s"/>
+<rect data-day="2026-11-16" class="l2" x="852.0" y="130" width="14" height="14" rx="3" style="animation-delay:6.755s"/>
+<rect data-day="2026-11-17" class="l1" x="852.0" y="148" width="14" height="14" rx="3" style="animation-delay:6.800s"/>
+<rect data-day="2026-11-18" class="l1" x="852.0" y="166" width="14" height="14" rx="3" style="animation-delay:6.845s"/>
+<rect data-day="2026-11-19" class="l1" x="852.0" y="184" width="14" height="14" rx="3" style="animation-delay:6.890s"/>
+<rect data-day="2026-11-20" class="l0" x="852.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-11-21" class="l1" x="852.0" y="220" width="14" height="14" rx="3" style="animation-delay:6.980s"/>
+<rect data-day="2026-11-22" class="l1" x="870.0" y="112" width="14" height="14" rx="3" style="animation-delay:6.890s"/>
+<rect data-day="2026-11-23" class="l2" x="870.0" y="130" width="14" height="14" rx="3" style="animation-delay:6.935s"/>
+<rect data-day="2026-11-24" class="l2" x="870.0" y="148" width="14" height="14" rx="3" style="animation-delay:6.980s"/>
+<rect data-day="2026-11-25" class="l4" x="870.0" y="166" width="14" height="14" rx="3" style="animation-delay:7.025s"/>
+<rect data-day="2026-11-26" class="l1" x="870.0" y="184" width="14" height="14" rx="3" style="animation-delay:7.070s"/>
+<rect data-day="2026-11-27" class="l1" x="870.0" y="202" width="14" height="14" rx="3" style="animation-delay:7.115s"/>
+<rect data-day="2026-11-28" class="l1" x="870.0" y="220" width="14" height="14" rx="3" style="animation-delay:7.160s"/>
+<rect data-day="2026-11-29" class="l4" x="888.0" y="112" width="14" height="14" rx="3" style="animation-delay:7.070s"/>
+<rect data-day="2026-11-30" class="l3" x="888.0" y="130" width="14" height="14" rx="3" style="animation-delay:7.115s"/>
+<rect data-day="2026-12-01" class="l1" x="888.0" y="148" width="14" height="14" rx="3" style="animation-delay:7.160s"/>
+<rect data-day="2026-12-02" class="l1" x="888.0" y="166" width="14" height="14" rx="3" style="animation-delay:7.205s"/>
+<rect data-day="2026-12-03" class="l0" x="888.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-04" class="l1" x="888.0" y="202" width="14" height="14" rx="3" style="animation-delay:7.295s"/>
+<rect data-day="2026-12-05" class="l0" x="888.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-06" class="l0" x="906.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-07" class="l0" x="906.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-08" class="l1" x="906.0" y="148" width="14" height="14" rx="3" style="animation-delay:7.340s"/>
+<rect data-day="2026-12-09" class="l1" x="906.0" y="166" width="14" height="14" rx="3" style="animation-delay:7.385s"/>
+<rect data-day="2026-12-10" class="l0" x="906.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-11" class="l0" x="906.0" y="202" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-12" class="l1" x="906.0" y="220" width="14" height="14" rx="3" style="animation-delay:7.520s"/>
+<rect data-day="2026-12-13" class="l1" x="924.0" y="112" width="14" height="14" rx="3" style="animation-delay:7.430s"/>
+<rect data-day="2026-12-14" class="l1" x="924.0" y="130" width="14" height="14" rx="3" style="animation-delay:7.475s"/>
+<rect data-day="2026-12-15" class="l3" x="924.0" y="148" width="14" height="14" rx="3" style="animation-delay:7.520s"/>
+<rect data-day="2026-12-16" class="l1" x="924.0" y="166" width="14" height="14" rx="3" style="animation-delay:7.565s"/>
+<rect data-day="2026-12-17" class="l2" x="924.0" y="184" width="14" height="14" rx="3" style="animation-delay:7.610s"/>
+<rect data-day="2026-12-18" class="l1" x="924.0" y="202" width="14" height="14" rx="3" style="animation-delay:7.655s"/>
+<rect data-day="2026-12-19" class="l2" x="924.0" y="220" width="14" height="14" rx="3" style="animation-delay:7.700s"/>
+<rect data-day="2026-12-20" class="l1" x="942.0" y="112" width="14" height="14" rx="3" style="animation-delay:7.610s"/>
+<rect data-day="2026-12-21" class="l2" x="942.0" y="130" width="14" height="14" rx="3" style="animation-delay:7.655s"/>
+<rect data-day="2026-12-22" class="l1" x="942.0" y="148" width="14" height="14" rx="3" style="animation-delay:7.700s"/>
+<rect data-day="2026-12-23" class="l0" x="942.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-24" class="l0" x="942.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-25" class="l1" x="942.0" y="202" width="14" height="14" rx="3" style="animation-delay:7.835s"/>
+<rect data-day="2026-12-26" class="l0" x="942.0" y="220" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-27" class="l0" x="960.0" y="112" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-28" class="l0" x="960.0" y="130" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-29" class="l1" x="960.0" y="148" width="14" height="14" rx="3" style="animation-delay:7.880s"/>
+<g class="race">
+  <g transform="translate(-96 109)">
+    <g class="cat" fill="#302720">
+      <!-- Each pair of legs pivots at the hip or shoulder. -->
+      <g transform="translate(-13 -17)">
+        <path class="far" d="M-5 0Q-3 8 -5 14Q-4 18 4 17Q8 14 3 11L6 0Z"/>
+        <path class="near" d="M-6 0Q-3 8 -5 14Q-4 18 4 17Q8 14 3 11L6 0Z"/>
+      </g>
+      <g transform="translate(15 -17)">
+        <path class="near" d="M-4 0L-3 14Q-3 18 5 17Q9 15 4 11L5 0Z"/>
+        <path class="far" d="M-4 0L-3 14Q-3 18 5 17Q9 15 4 11L5 0Z"/>
+      </g>
+      <g transform="translate(-18 -24)">
+        <path class="tail" d="M2 0C-20 3 -10 -30 -29 -22C-38 -18 -32 -10 -28 -13" stroke="#302720" stroke-width="7" stroke-linecap="round" fill="none"/>
+      </g>
+      <path d="M-23 -21Q-22 -35 -5 -33L19 -32Q30 -18 13 -12Q3 -13 -11 -10Q-24 -10 -23 -21"/>
+      <g transform="translate(23 -33)">
+        <path d="M-14 0L-16 -18Q-16 -21 -5 -13Q2 -15 7 -13Q17 -23 16 -17L16 -1Q16 12 2 13Q-14 13 -14 0Z"/>
+        <g fill="#faf8f2">
+          <ellipse cx="-3" cy="-2" rx="3.3" ry="4.4"/><ellipse cx="10" cy="-2" rx="3.3" ry="4.4"/>
+        </g>
+        <ellipse cx="-1.7" cy="-2" rx="1.4" ry="2.7"/><ellipse cx="11.3" cy="-2" rx="1.4" ry="2.7"/>
+        <path d="M2 3L7 3L4.5 6Z" fill="#d05229"/>
+        <path d="M-8 3L-21 1M-8 5L-21 7M14 3L23 1M14 5L23 7" stroke="#756658" stroke-linecap="round" stroke-width="1.3"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(0 95)">
+    <g class="ball">
+      <path d="M-9 5C-25 18 -25 -8 -43 4" fill="none" stroke="#d05229" stroke-width="2.4" stroke-linecap="round"/>
+      <g class="roll">
+        <circle r="14" fill="#d05229"/>
+        <path d="M-12 2Q-8 -9 6 -11M-11 6Q-2 -8 10 -7M-6 10Q-4 1 12 -3M6 -1Q6 8 0 12M10 -2Q11 6 6 10" fill="none" stroke="#ffcf92" stroke-linecap="round" stroke-width="1.6"/>
+      </g>
+    </g>
+  </g>
+</g>
+</svg>
