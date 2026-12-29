@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="26" viewBox="0 0 116 26">
+  <style>
+    @media (prefers-color-scheme:dark) {
+      rect { fill:#5c3d2e;stroke:#785341 } text { fill:#fff1db }
+    }
+  </style>
+  <rect x=".5" y=".5" width="115" height="25" rx="12.5" fill="#4e3123" stroke="#694534"/>
+  <text x="58" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#fff6ea">Agent Systems</text>
+</svg>
