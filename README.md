@@ -11,13 +11,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/tag-distillation.svg" alt="Knowledge Distillation" height="26">
+  <img src="./assets/tag-post-training.svg" alt="Post-Training" height="26">
   &nbsp;
-  <img src="./assets/tag-llm.svg" alt="LLM Training" height="26">
-  &nbsp;
-  <img src="./assets/tag-systems.svg" alt="AI Systems" height="26">
-  &nbsp;
-  <img src="./assets/tag-security.svg" alt="Code Security" height="26">
+  <img src="./assets/tag-agent-systems.svg" alt="Agent Systems" height="26">
 </p>
 
 <p align="center">
