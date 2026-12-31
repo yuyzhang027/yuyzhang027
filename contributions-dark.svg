@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img">
-<title>Daily contributions · 279 active days</title>
+<title>Daily contributions · 280 active days</title>
 <desc>A cat chases a ball of yarn above the public GitHub calendar. Darker orange in light mode and brighter orange in dark mode indicate more contributions.</desc>
 <style>
 .l0{--tile:#3a3731;fill:var(--tile)}.l1{--tile:#754631;fill:var(--tile)}.l2{--tile:#ad5935;fill:var(--tile)}.l3{--tile:#e58350;fill:var(--tile)}.l4{--tile:#ffbd81;fill:var(--tile)}
@@ -28,7 +28,7 @@
 <rect width="1000" height="280" rx="16" fill="#252420"/>
 <g fill="#fff1d8" font-family="Georgia, 'Times New Roman', serif">
   <text x="24" y="40" font-size="29" letter-spacing="-.6">Daily contributions</text>
-  <text x="973" y="38" text-anchor="end" font-size="21" font-style="italic" fill="#c8bca8">279 active days</text>
+  <text x="973" y="38" text-anchor="end" font-size="21" font-style="italic" fill="#c8bca8">280 active days</text>
 </g>
 <g fill="#c8bca8" font-family="Arial, sans-serif" font-size="16">
 <text x="24.0" y="258">Jan</text>
@@ -411,7 +411,8 @@
 <rect data-day="2026-12-27" class="l0" x="960.0" y="112" width="14" height="14" rx="3"/>
 <rect data-day="2026-12-28" class="l0" x="960.0" y="130" width="14" height="14" rx="3"/>
 <rect data-day="2026-12-29" class="l3" x="960.0" y="148" width="14" height="14" rx="3" style="animation-delay:7.880s"/>
-<rect data-day="2026-12-30" class="l0" x="960.0" y="166" width="14" height="14" rx="3"/>
+<rect data-day="2026-12-30" class="l3" x="960.0" y="166" width="14" height="14" rx="3" style="animation-delay:7.925s"/>
+<rect data-day="2026-12-31" class="l0" x="960.0" y="184" width="14" height="14" rx="3"/>
 <g class="race">
   <g transform="translate(-96 109)">
     <g class="cat" fill="#fff1d8">
