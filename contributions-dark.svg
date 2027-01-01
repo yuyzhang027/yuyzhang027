@@ -413,6 +413,7 @@
 <rect data-day="2026-12-29" class="l3" x="960.0" y="148" width="14" height="14" rx="3" style="animation-delay:7.880s"/>
 <rect data-day="2026-12-30" class="l3" x="960.0" y="166" width="14" height="14" rx="3" style="animation-delay:7.925s"/>
 <rect data-day="2026-12-31" class="l0" x="960.0" y="184" width="14" height="14" rx="3"/>
+<rect data-day="2027-01-01" class="l0" x="960.0" y="202" width="14" height="14" rx="3"/>
 <g class="race">
   <g transform="translate(-96 109)">
     <g class="cat" fill="#fff1d8">
